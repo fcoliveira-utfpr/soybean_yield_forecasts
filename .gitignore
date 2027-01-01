@@ -25,3 +25,15 @@ artigo_overleaf.zip
 
 # artigos de terceiros (direitos autorais) colocados na raiz para leitura
 /*.pdf
+
+# dados pesados: ficam nas releases do GitHub (analise/dados_release.py)
+dados/gee_pr/
+dados/brdwgd_pr/
+dados/natural_earth/
+resultados/pr/base.csv
+resultados/pr/veg_series.csv
+resultados/pr/bh_mensal.csv
+resultados/pr/clima_janelas_1992_2025.csv
+resultados/pr/oof/
+dist/
+resultados/pr/logs/

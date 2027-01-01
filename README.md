@@ -29,7 +29,7 @@ from a bootstrap of whole seasons.
 |---|---|
 | **Dependence** | The first spatial mode holds 63% of the variance of yield anomalies. The 7,600 records are equivalent to about 53 independent observations. |
 | **Validation** | LightGBM reaches a skill of 0.66 under random splits **even when yields are paired with the weather of the following season**, and −0.33 when whole seasons are withheld. |
-| **Skill by date** | Season-out skill of 0.03 at the end of October, 0.13 at the end of December, 0.33 (0.03 to 0.53) in early February and 0.42 (0.18 to 0.58) at the end of March. Rolling origin, 2008 to 2025: 0.22 (−0.16 to 0.45) in early February and 0.39 (0.11 to 0.57) at the end of March. |
+| **Skill by date** | Season-out skill of 0.03 at the end of October, 0.13 at the end of December, 0.33 (0.03 to 0.53) in early February and 0.42 (0.18 to 0.58) at the end of March. Rolling origin, 2008 to 2025: 0.21 (−0.16 to 0.45) in early February and 0.38 (0.11 to 0.57) at the end of March. |
 | **Dependence on 2022** | Without the 2022 harvest, the early-February skill falls to 0.18 (season out) and 0.03 (rolling origin). |
 | **Where** | Skill is positive in the warm and drier west and north and negative in the cool southern and eastern plateaus. |
 | **ENSO** | Changes November to December rainfall and water deficit in almost all municipalities, but yield in none (FDR 10%), and adds no skill. |
